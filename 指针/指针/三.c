@@ -122,31 +122,59 @@
 //	}
 //}
 //也可：
-void sort_arr(int *arr, int sz)
-{
-	for (int i = 0; i < sz - 1; i++)
-	{
-		for (int j = 0; j < sz - i - 1; j++)
-		{
-			if (*(arr+j) > *(arr + j + 1))
-			{
-				int flag = 0;
-				int temp = *(arr + j);
-				*(arr + j) = *(arr + j + 1);
-				*(arr + j + 1) = temp;
-			}
-		}
-	}
-}
+//void sort_arr(int *arr, int sz)
+//{
+//	for (int i = 0; i < sz - 1; i++)
+//	{
+//		for (int j = 0; j < sz - i - 1; j++)
+//		{
+//			if (*(arr+j) > *(arr + j + 1))
+//			{
+//				int flag = 0;
+//				int temp = *(arr + j);
+//				*(arr + j) = *(arr + j + 1);
+//				*(arr + j + 1) = temp;
+//			}
+//		}
+//	}
+//}
+//
+//int main()
+//{
+//	int arr[10] = { 0,5,6,4,3,2,1,8,9,7 };
+//	int sz = sizeof(arr) / sizeof(arr[0]);
+//	sort_arr(arr, sz);
+//	for (int i = 0;i < sz;i++)
+//	{
+//		printf("%d ", arr[i]);
+//	}
+//	return 0;
+//}
 
-int main()
-{
-	int arr[10] = { 0,5,6,4,3,2,1,8,9,7 };
-	int sz = sizeof(arr) / sizeof(arr[0]);
-	sort_arr(arr, sz);
-	for (int i = 0;i < sz;i++)
-	{
-		printf("%d ", arr[i]);
-	}
-	return 0;
-}
+//int main()
+//{
+//	int n = 10;
+//	int* p = &n;//一级指针
+//	int** pp = &p;//pp是指针变量（二级指针变量）
+//	printf("%d\n", **pp);
+//	**pp = 100;
+//	printf("%d\n", **pp);
+//	return 0;
+//}
+
+//int main()
+//{
+//	int arr1[] = { 1,2,3,4,5 };
+//	int arr2[] = { 2,3,4,5,6 };
+//	int arr3[] = { 3,4,5,6,7 };
+//	int* arr[3] = { arr1,arr2,arr3 };
+//	for (int i = 0;i < 3;i++)
+//	{
+//		for (int j = 0;j < 5;j++)
+//		{
+//			printf("%d ", arr[i][j]);
+//		}
+//		printf("\n");
+//	}
+//	return 0;
+//}
